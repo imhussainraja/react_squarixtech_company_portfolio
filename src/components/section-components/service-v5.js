@@ -51,9 +51,9 @@ class ServiceV5 extends Component {
 		                {/* /.service-two__single-image */}
 		                <div className="service-two__single-inner" >
 		                  <i className="fal fa-hand-holding-usd" />
-		                  <h3><Link to={`/service-details/${serviceData[0]['service-id']}`}>Website development</Link></h3>
+		                  <h3><Link to={`/service-details/Website-Development`}>Website development</Link></h3>
 		                  <p>Empower your website's potential with our versatile development solutions</p>
-		                  <Link to={`/service-details/${serviceData[0]['service-id']}`} className="service-two__link"><i className="fa fa-long-arrow-alt-right" /></Link>
+		                  <Link to={`/service-details/Website-Development`} className="service-two__link"><i className="fa fa-long-arrow-alt-right" /></Link>
 		                  {/* /.service-two__link */}
 		                </div>{/* /.service-two__single-inner */}
 		              </div>{/* /.service-two__single */}
@@ -64,9 +64,9 @@ class ServiceV5 extends Component {
 		                {/* /.service-two__single-image */}
 		                <div className="service-two__single-inner">
 		                  <i className="fal fa-umbrella-beach" />
-		                  <h3><Link to={`/service-details/${serviceData[1]['service-id']}`}>Digital Marketing</Link></h3>
+		                  <h3><Link to={`/service-details/Digital-Marketing`}>Digital Marketing</Link></h3>
 		                  <p>Strategically crafted campaigns to boost your online presence and Targeted advertising that speaks directly to your audience</p>
-		                  <Link to={`/service-details/${serviceData[1]['service-id']}`} className="service-two__link"><i className="fa fa-long-arrow-alt-right" /></Link>
+		                  <Link to={`/service-details/Digital-Marketing`} className="service-two__link"><i className="fa fa-long-arrow-alt-right" /></Link>
 		                  {/* /.service-two__link */}
 		                </div>{/* /.service-two__single-inner */}
 		              </div>{/* /.service-two__single */}
@@ -77,9 +77,9 @@ class ServiceV5 extends Component {
 		                {/* /.service-two__single-image */}
 		                <div className="service-two__single-inner">
 		                  <i className="fal fa-paper-plane" />
-		                  <h3><Link to={`/service-details/${serviceData[3]['service-id']}`}>Shopify Store</Link></h3>
+		                  <h3><Link to={`/service-details/Shopify-Store-Creation-Services`}>Shopify Store</Link></h3>
 		                  <p>Unlock Your E-commerce Potential. Begin Your Journey with Shopify Store Development</p>
-		                  <Link to={`/service-details/${serviceData[3]['service-id']}`} className="service-two__link"><i className="fa fa-long-arrow-alt-right" /></Link>
+		                  <Link to={`/service-details/Shopify-Store-Creation-Services`} className="service-two__link"><i className="fa fa-long-arrow-alt-right" /></Link>
 		                  {/* /.service-two__link */}
 		                </div>{/* /.service-two__single-inner */}
 		              </div>{/* /.service-two__single */}
@@ -90,9 +90,9 @@ class ServiceV5 extends Component {
 		                {/* /.service-two__single-image */}
 		                <div className="service-two__single-inner">
 		                  <i className="fal fa-chart-network" />
-		                  <h3><Link to={`/service-details/${serviceData[2]['service-id']}`}>Branding</Link></h3>
+		                  <h3><Link to={`/service-details/Branding-and-Logo-Design`}>Branding</Link></h3>
 		                  <p>Your brand's essence is the cornerstone of our design process</p>
-		                  <Link to={`/service-details/${serviceData[2]['service-id']}`} className="service-two__link"><i className="fa fa-long-arrow-alt-right" /></Link>
+		                  <Link to={`/service-details/Branding-and-Logo-Design`} className="service-two__link"><i className="fa fa-long-arrow-alt-right" /></Link>
 		                  {/* /.service-two__link */}
 		                </div>{/* /.service-two__single-inner */}
 		              </div>{/* /.service-two__single */}
